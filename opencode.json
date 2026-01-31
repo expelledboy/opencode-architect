@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "docs/methodology/ddd-overview.md",
+    "docs/methodology/orca-overview.md",
+    "docs/methodology/task-based-ui.md",
+    "docs/workflow/gate-rules.md"
+  ],
+  "permission": {
+    "edit": "ask",
+    "bash": {
+      "*": "ask",
+      "ls *": "allow",
+      "cat *": "allow",
+      "mkdir *": "allow"
+    },
+    "skill": {
+      "*": "allow"
+    }
+  }
+}
