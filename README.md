@@ -65,7 +65,7 @@ Then run the workflow:
 
 ### Gate 1: Domain Discovery (`/ddd-start`)
 
-The `@architect` agent (Claude Opus) facilitates domain modeling through guided discovery.
+The `@architect` agent (Claude Opus via GitHub Copilot) facilitates domain modeling through guided discovery.
 
 **What it does:**
 - Asks clarifying questions about the business domain
@@ -231,7 +231,7 @@ Running `/ddd-start A habit tracking app` produces artifacts like:
 your-project/
 ├── .opencode/
 │   ├── agents/
-│   │   └── architect.md         # @architect subagent (Opus model)
+│   │   └── architect.md         # @architect subagent (github-copilot/claude-opus-4.5)
 │   ├── skills/
 │   │   ├── define-domain/
 │   │   │   └── SKILL.md         # DDD extraction methodology
@@ -267,10 +267,20 @@ Edit `.opencode/agents/architect.md`:
 
 ```yaml
 ---
-model: anthropic/claude-sonnet-4-20250514  # Use Sonnet instead of Opus
+# GitHub Copilot (default):
+model: github-copilot/claude-opus-4.5
+
+# Or use Anthropic direct:
+# model: anthropic/claude-opus-4-20250514
+
+# Or use a lighter model:
+# model: github-copilot/claude-sonnet-4.5
+
 temperature: 0.3  # Adjust creativity
 ---
 ```
+
+Run `opencode models` to see all available models for your configured providers.
 
 ### Add Domain-Specific Examples
 

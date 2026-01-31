@@ -85,7 +85,7 @@ Common issues and solutions when using opencode-architect.
 
 3. **Ensure `hidden: true` is NOT set**
 
-4. **Check the model is accessible** - if using `anthropic/claude-opus-4-20250514`, ensure your API key has access to that model
+4. **Check the model is accessible** - if using `github-copilot/claude-opus-4.5`, ensure your GitHub Copilot subscription has access to that model (some models require Pro+)
 
 ## Gate Blocked Unexpectedly
 
@@ -137,13 +137,22 @@ Common issues and solutions when using opencode-architect.
 
 1. **Model ID is correct** in `.opencode/agents/architect.md`:
    ```yaml
+   # For GitHub Copilot:
+   model: github-copilot/claude-opus-4.5
+   
+   # For Anthropic direct:
    model: anthropic/claude-opus-4-20250514
    ```
 
-2. **API key has access** to the specified model
+2. **API key/subscription has access** to the specified model
 
 3. **Fallback option:** Edit the agent file to use a different model:
    ```yaml
+   # GitHub Copilot alternatives:
+   model: github-copilot/claude-sonnet-4.5
+   model: github-copilot/gpt-5.1-codex
+   
+   # Anthropic direct alternatives:
    model: anthropic/claude-sonnet-4-20250514
    ```
 

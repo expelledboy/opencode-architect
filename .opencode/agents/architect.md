@@ -1,7 +1,7 @@
 ---
 description: "Domain-Driven Design architect for modeling business domains and mapping to UI architecture. Use for requirements analysis, domain modeling, and ORCA mapping."
 mode: subagent
-model: anthropic/claude-opus-4-20250514
+model: github-copilot/claude-opus-4.5
 temperature: 0.2
 
 tools:
